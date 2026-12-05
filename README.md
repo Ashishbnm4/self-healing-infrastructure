@@ -52,7 +52,7 @@ self-healing-infrastructure/
 
 ## 📅 Project Progress
 
-### Day 1 – Environment Setup & Initial Configuration
+### Environment Setup & Initial Configuration
 
 **Completed:**
 
