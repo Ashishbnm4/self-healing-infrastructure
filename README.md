@@ -78,4 +78,36 @@ self-healing-infrastructure/
 
 Build a fully functional self-healing infrastructure that detects failures and automatically restores services without manual intervention.
 
+HEAD
 This project is being developed step by step as part of my DevOps learning journey.
+
+This project is being developed step by step as part of my DevOps learning journey.
+## Day 3 – Ansible Automation Setup
+
+### Completed
+
+- Created Python virtual environment for webhook development.
+- Installed Flask for webhook integration.
+- Created Ansible inventory.
+- Created Nginx recovery playbook.
+- Prepared automated Docker container restart.
+- Added HTTP health-check verification using Ansible.
+- Configured project Git ignore rules.
+
+### Ansible Automation
+
+The Ansible playbook is designed to:
+
+1. Restart the Nginx Docker container.
+2. Verify Nginx HTTP availability.
+3. Retry health checks if the service is not immediately available.
+4. Report successful infrastructure recovery.
+
+### Next Steps
+
+- Develop Python Flask webhook.
+- Integrate Alertmanager with the webhook.
+- Trigger Ansible automatically when Nginx fails.
+- Test complete self-healing functionality.
+
+ (Day 3: Add Ansible automation and webhook environment)
